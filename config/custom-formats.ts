@@ -1,0 +1,51 @@
+// Custom Gen 6 Multi Battle (4-player 2v2) formats
+
+export const Formats: import('../sim/dex-formats').FormatList = [
+	{
+		section: "Gen 6 Multi Battle (2v2 / 4 คน)",
+		column: 1,
+	},
+	{
+		name: "[Gen 6] Multi Battle",
+		desc: "Gen 6 4-player 2v2 Multi Battle (Doubles OU ruleset, up to 6 Pokemon per player).",
+		mod: 'gen6',
+		gameType: 'multi',
+		searchShow: false,
+		tournamentShow: false,
+		rated: false,
+		ruleset: ['Standard Doubles'],
+		banlist: ['DUber', 'Soul Dew', 'Dark Void', 'Swagger'],
+	},
+	{
+		name: "[Gen 6] Multi Battle (3v3)",
+		desc: "Gen 6 4-player 2v2 Multi Battle with 3 Pokemon per player (6 per team).",
+		mod: 'gen6',
+		gameType: 'multi',
+		searchShow: false,
+		tournamentShow: false,
+		rated: false,
+		ruleset: ['Standard Doubles', 'Max Team Size = 3'],
+		banlist: ['DUber', 'Soul Dew', 'Dark Void', 'Swagger'],
+	},
+	{
+		name: "[Gen 6] Multi Battle (Anything Goes)",
+		desc: "Gen 6 4-player 2v2 Multi Battle with no tier bans (Legendaries & Mega Rayquaza allowed).",
+		mod: 'gen6',
+		gameType: 'multi',
+		searchShow: false,
+		tournamentShow: false,
+		rated: false,
+		ruleset: ['Obtainable', 'Team Preview', 'HP Percentage Mod', 'Cancel Mod', 'Endless Battle Clause'],
+	},
+	{
+		name: "[Gen 6] Multi Random Battle",
+		desc: "Gen 6 4-player 2v2 Multi Battle with randomized Gen 6 teams (3 Pokemon per player).",
+		mod: 'gen6',
+		team: 'random',
+		gameType: 'multi',
+		searchShow: false,
+		tournamentShow: false,
+		rated: false,
+		ruleset: ['Max Team Size = 3', 'Obtainable', 'Species Clause', 'HP Percentage Mod', 'Cancel Mod', 'Sleep Clause Mod', 'Illusion Level Mod'],
+	},
+];
